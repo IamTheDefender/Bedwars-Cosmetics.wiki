@@ -1,1 +1,1 @@
-# **Discord server:** [click me!](https://discord.gg/AxGvZae37n) 
+ **Discord server:** [click me!](https://discord.gg/AxGvZae37n) **Author**: _IamTheDefender_ 
