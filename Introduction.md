@@ -17,5 +17,5 @@ Bedwars1058 Cosmetics Addon is an cosmetics addon for the plugin so called [Bedw
 * IslandToppers (Does not come with premade, can be added manually)
 
 
-# **Installation**
+# **Install**
 Make sure you have the following plugins installed before installing this plugin, [Citizens](https://ci.citizensnpcs.co/job/citizens2/), [Vault](https://dev.bukkit.org/projects/vault), [World Edit](https://dev.bukkit.org/projects/worldedit) and Any Economy Plugin. Place Cosmetics downloaded jar in the plugins folder, make sure your server version is anything between 1.8 to 1.12.2, if your server version is older or newer the plugin will not work! Now just start your server and it should start up just fine. It is recommended to use PlaceHolderAPI for placeholders.
