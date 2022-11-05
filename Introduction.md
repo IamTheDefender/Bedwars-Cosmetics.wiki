@@ -19,3 +19,44 @@ Bedwars1058 Cosmetics Addon is an cosmetics addon for the plugin so called [Bedw
 
 # **Install**
 Make sure you have the following plugins installed before installing this plugin, [Citizens](https://ci.citizensnpcs.co/job/citizens2/), [Vault](https://dev.bukkit.org/projects/vault), [World Edit](https://dev.bukkit.org/projects/worldedit) and Any Economy Plugin. Place Cosmetics downloaded jar in the plugins folder, make sure your server version is anything between 1.8 to 1.12.2, if your server version is older or newer the plugin will not work! Now just start your server and it should start up just fine. It is recommended to use PlaceHolderAPI for placeholders.
+
+
+# **Placeholders**
+Placeholder's for name of the selected Cosmetic
+
+* %bwc_selected_vd% 
+* %bwc_selected_dc%
+* %bwc_selected_skin% 
+* %bwc_selected_km% 
+* %bwc_selected_ws%
+* %bwc_selected_glyph%
+* %bwc_selected_bbe% 
+* %bwc_selected_pt%
+* %bwc_selected_spray%
+* %bwc_selected_finalkill%
+
+Placeholder's for number of cosmetics they own
+
+* %bwc_owned_vd%
+* %bwc_owned_ws%
+* %bwc_owned_shopkeeper%
+* %bwc_owned_pt%
+* %bwc_owned_km%
+* %bwc_owned_gly%
+* %bwc_owned_finalkill%
+* %bwc_owned_dc%
+* %bwc_owned_bbe%
+* %bwc_owned_spray%
+
+Placeholder's for total registered cosmetics
+
+* %bwc_total_vd%
+* %bwc_total_ws%
+* %bwc_total_shopkeeper%
+* %bwc_total_pt%
+* %bwc_total_km%
+* %bwc_total_gly%
+* %bwc_total_finalkill%
+* %bwc_total_dc%
+* %bwc_total_bbe%
+* %bwc_total_spray%
