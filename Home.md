@@ -3,6 +3,7 @@
 # **Introduction**
 * [`What is this?`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#what-is-this)
 * [`Installation`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#install)
+* [`Placeholders`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#placeholders)
 
 # **Guides**
 * [`Creating custom cosmetics`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/CustomCosmetics)
