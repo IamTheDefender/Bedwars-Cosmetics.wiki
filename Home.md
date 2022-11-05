@@ -6,6 +6,7 @@
 
 # **Guides**
 * [`Creating custom cosmetics`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/CustomCosmetics)
+* [`Editing names and lores`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki#editing-names-and-lores)
 * [`Using developer API`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/API)
 
 # **Commands**
@@ -42,3 +43,6 @@
 * `bwcosmetics.reload (Reload Command)`
 * `bwcosmetics.help (Help command)`
 * `bwcosmetics.admin (This permission is not for players and just to prevent bugs)`
+
+# **Editing names and lores**
+To edit names and lores for items in menu's, you can go to language files (by default they should be present in default language file of bedwars1058) once in the language file you can find all of them with `cosmetics.` preifx for example, to find item `None` of ShopKeeperSkins, find `cosmetics.shopkeeperskins.none` it will have `.name` and `.lores`.
