@@ -6,7 +6,7 @@
 * [`Placeholders`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#placeholders)
 
 # **Guides**
-* [`Setting Island Topper Location`] (/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/IslandTopper)
+* [`Setting Island Topper Location`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/IslandTopper)
 * [`Creating custom cosmetics`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/CustomCosmetics)
 * [`Editing names and lores`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki#editing-names-and-lores)
 * [`Using developer API`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/API)
