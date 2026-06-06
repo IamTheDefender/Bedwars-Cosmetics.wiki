@@ -1,50 +1,69 @@
-# **Navigation**
+# BedWars Cosmetics Wiki
+BedWars Cosmetics is a BedWars addon that adds a full cosmetics system in one plugin:
 
-# **Introduction**
-* [`What is this?`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#what-is-this)
-* [`Installation`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#install)
-* [`Placeholders`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/Introduction#placeholders)
+- Bed Break Effects
+- Death Cries
+- Final Kill Effects
+- Glyphs
+- Island Toppers
+- Kill Messages
+- Projectile Trails
+- Shopkeeper Skins
+- Sprays
+- Victory Dances
+- Wood Skins
 
-# **Guides**
-* [`Setting Island Topper Location`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/IslandTopper)
-* [`Creating custom cosmetics`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/CustomCosmetics)
-* [`Editing names and lores`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki#editing-names-and-lores)
-* [`Using developer API`](/IamTheDefender/BedWars1058-Cosmetics-Free/wiki/API)
+It also gives you:
 
-# **Commands**
-* /bwc help - _this can be used for help and would list further commands!_
-* /bwc reload - reloads all the YAML's!
-* /bwc menu - _opens the main menu._
-* /bwc km - _opens the kill messages menu._
-* /bwc ws - _opens the wood skins menu._
-* /bwc dc - _opens the death cries menu._
-* /bwc sprays - _opens the sprays menu._
-* /bwc shopkeeper - _opens the shopkeeper skins menu._
-* /bwc glyphs - _opens the glyphs menu._
-* /bwc bbe - _opens the bed break effects menu._
-* /bwc finalke - _opens the final kill effects menu._
-* /bwc pt - _opens the projectile trails menu._
-* /bwc vd - _opens the victory dances menu._
-* /bwc it - _opens the island toppers menu.
+- GUI menus
+- previews
+- economy purchases through Vault
+- permission based unlocks
+- multiple storage backends
+- language-file based user text
+- an API you can use from your own plugin
 
-# **Permissions**
-## **Cosmetics Permissions _(Case-sensitive)_**
-* `woodskin.Example-Test`
-* `VictoryDances.Example-Test`
-* `ShopKeeperSkins.Example-Test`
-* `pt.Example-Test`
-* `KillMessages.Example-Test`
-* `Glyphs.Example-Test`
-* `finalkilleffect.Example-Test`
-* `DeathCries.Example-Test`
-* `bedbreakeffect.Example-Test`
-* `Sprays.Example-Test`
+For server owners, you can follow the instructions below:
 
-## **Other Permissions**
+1. [Installation and First Setup](Installation-and-First-Setup)
+2. [Configuration Reference](Configuration-Reference)
+3. [Commands and Permissions](Commands-and-Permissions)
 
-* `bwcosmetics.reload (Reload Command)`
-* `bwcosmetics.help (Help command)`
-* `bwcosmetics.admin (This permission is not for players and just to prevent bugs)`
+For server owners looking to customize the plugin, look here:
 
-# **Editing names and lores**
-To edit names and lores for items in menu's, you can go to language files (by default they should be present in default language file of bedwars1058) once in the language file you can find all of them with `cosmetics.` preifx for example, to find item `None` of ShopKeeperSkins, find `cosmetics.shopkeeperskins.none` it will have `.name` and `.lores`.
+1. [Cosmetic Categories](Cosmetic-Categories)
+2. [Adding Cosmetics from Config](Adding-Cosmetics-from-Config)
+3. [Language Files and Messages](Language-Files-and-Messages)
+
+If you are a developer and want to build on top of the plugin:
+
+1. [Developer API](Developer-API)
+2. [Creating Custom Cosmetics in Code](Creating-Custom-Cosmetics-in-Code)
+3. [Libraries and Dependencies](Libraries-and-Dependencies)
+4. [Contributing](Contributing)
+
+If something is broken, read [Troubleshooting](Troubleshooting) before opening an issue or making a support ticket.
+
+## What this plugin supports
+Supported BedWars targets:
+
+- BedWars1058
+- BedWars2023
+- BedWarsProxy / BWProxy2023
+- Screaming BedWars
+- More to come; have a suggestion? let me know.
+
+If none of those are installed, the plugin disables itself.
+
+## Main rules before you do anything
+- Do not put user-facing text in config files. Messages, names and lore belong in language files.
+- Do not use SQLite in proxy mode.
+- Do not assume storage is only MySQL now. Read the storage section and set `database.type` correctly.
+- Do not skip preview setup and then complain that previews do not work.
+- Do not skip the wiki and then ask why a category that needs assets has no assets.
+
+## Project links
+- Main repo: [GitHub](https://github.com/IamTheDefender/BW1058-Cosmetics)
+- Support server: [Discord](https://discord.iamthedefender.xyz)
+- Author site: [iamthedefender.xyz](https://iamthedefender.xyz)
+- License: [GPL-3.0](https://github.com/IamTheDefender/BW1058-Cosmetics/blob/main/LICENSE)
