@@ -1,6 +1,8 @@
 # Installation and First Setup
 Please make sure to read this before reporting "plugin not working" issues...
 
+## NOTE: this wiki is for v2.0 or above.
+
 ## Requirements
 You need:
 
@@ -93,7 +95,6 @@ Supported values:
 - `MARIADB`
 - `POSTGRESQL`
 - `MONGODB`
-- `REDIS`
 
 ### When to use SQLite
 Use SQLite if:
